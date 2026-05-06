@@ -1,0 +1,84 @@
+{
+  "identity": {
+    "language": {
+      "value": "Russian",
+      "updated": "2026-05-06"
+    },
+    "name": {
+      "value": "User name",
+      "updated": "2026-05-06"
+    },
+    "full_name": {
+      "value": "Abdulaev Shokhrukh Zatulaevich",
+      "updated": "2026-05-06"
+    },
+    "age": {
+      "value": "19",
+      "updated": "2026-05-06"
+    },
+    "profession": {
+      "value": "accountant",
+      "updated": "2026-05-06"
+    },
+    "birthday": {
+      "value": "June 15, 2006",
+      "updated": "2026-05-06"
+    },
+    "university": {
+      "value": "Tashkent State Economic University",
+      "updated": "2026-05-06"
+    },
+    "company_name": {
+      "value": "Woxweb Prime",
+      "updated": "2026-05-06"
+    }
+  },
+  "preferences": {},
+  "projects": {
+    "configures_ai_functions": {
+      "value": "User configures and sets up my functions",
+      "updated": "2026-05-06"
+    },
+    "verdiq_presentation_status": {
+      "value": "approved",
+      "updated": "2026-05-06"
+    },
+    "developed_me": {
+      "value": "true",
+      "updated": "2026-05-06"
+    },
+    "Verdiq_Presentation_Status": {
+      "value": "participating",
+      "updated": "2026-05-06"
+    },
+    "Verdiq": {
+      "value": "startup_project",
+      "updated": "2026-05-06"
+    },
+    "project_name": {
+      "value": "Woxweb Prime",
+      "updated": "2026-05-06"
+    }
+  },
+  "relationships": {
+    "friend_name": {
+      "value": "Kuchkarov Timur",
+      "updated": "2026-05-06"
+    },
+    "mother_name": {
+      "value": "мама",
+      "updated": "2026-05-06"
+    }
+  },
+  "wishes": {},
+  "notes": {
+    "system_errors": {
+      "value": "841 errors",
+      "updated": "2026-05-06"
+    },
+    "creation_context": {
+      "value": "Created for Woxweb Prime project",
+      "updated": "2026-05-06"
+    }
+  }
+}
