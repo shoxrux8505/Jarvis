@@ -1,7 +1,9 @@
-# 🤖 WoxWeb Prime (39)
-### The Ultimate Cross-Platform Personal AI Assistant — By FatihMakes
 
-> 📺 **[Watch the full setup video on YouTube](https://youtu.be/ej1f5OE3SNQ?si=lCxDhJix9ungq1Ry)**
+![alt text](image.png)
+# 🤖 WoxWeb Prime (39)
+### The Ultimate Cross-Platform Personal AI Assistant 
+
+
 
 A real-time voice AI that can hear, see, understand, and control your computer — on any OS. Supporting Windows, macOS, and Linux. Local execution. Zero subscriptions. Engineered for total autonomy.
 
@@ -41,8 +43,8 @@ It's not just an assistant — it's an extension of your digital life.
 ## ⚡ Quick Start
 
 ```bash
-git clone https://github.com/FatihMakes/WoxWeb Prime.git
-cd WoxWeb Prime
+git clone https://github.com/shoxrux8505/Jarvis.git
+cd Jarvis
 pip install -r requirements.txt
 playwright install
 python main.py
@@ -70,13 +72,5 @@ Licensed under **[Creative Commons BY-NC 4.0](https://creativecommons.org/licens
 
 ---
 
-## 👤 Connect with the Creator
 
-Engineered by a developer building a real-world JARVIS-style assistant.
-⭐ **Star the repository to support the journey to Mark 100.**
-
-| Platform | Link |
-|---|---|
-| YouTube | [@FatihMakes](https://www.youtube.com/@FatihMakes) |
-| Instagram | [@fatihmakes](https://www.instagram.com/fatihmakes) |
 
